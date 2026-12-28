@@ -44,6 +44,6 @@ Sistem ve ağ eğitimimin projesinde, bir şirketin ihtiyaç duyacağı altyapı
 | 🔐 **Kriptografi** | RSA, AES-GCM, X.509, dijital imza |
 | 🤖 **Yapay zeka** | Ollama, scikit-learn, YOLO |
 
-## 📫 Bana ulaş
+## 📫 İletişim
 
 [LinkedIn](www.linkedin.com/in/muhammedsakzeki)
