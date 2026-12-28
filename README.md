@@ -1,6 +1,6 @@
 # Muhammed Sakzeki
 
-**Siber güvenlik öğrencisi.** Bir sistemi önce uçtan uca kuruyor, sonra nasıl saldırıya uğrayacağını ve nasıl korunacağını öğreniyorum.
+**Jr. Cyber Security Specialist.** Sistemleri uçtan uca kuruyor, nasıl saldırıya uğradıklarını inceliyor ve onları koruyan araçlar geliştiriyorum.
 
 > Sistemi kur → saldırıyı anla → izini bul → savunmasını kur
 
