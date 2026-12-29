@@ -19,7 +19,7 @@
 | 🦈 [**Camgöz Mini SIEM**](https://github.com/muhammedcyber/camgoz-siem) | Linux ve Windows loglarını toplar, saldırıları tespit eder, alarmları yerel yapay zekaya analiz ettirir | Python, FastAPI, scikit-learn, Ollama |
 | 🎣 [**Phishing Analizörü**](https://github.com/muhammedcyber/phishing-analyzer) | Şüpheli link, e-posta ve SMS'lere risk skoru verir, nedenini sade Türkçe açıklar | Python, Streamlit, Ollama |
 | 🔐 [**Sertifika Otoritesi**](https://github.com/muhammedcyber/sertifika-otoritesi) | Sertifikayla kimlik doğrulayan, uçtan uca şifreli mesajlaşma ve ortadaki adam saldırısı gösterimi | Python, RSA, X.509, AES-GCM |
-| 🍽️ [**Alerji Tepsisi**](https://github.com/muhammedcyber/alerji-tepsisi) ** | Yemek tepsisinin fotoğrafından yemekleri tanır, reçetelere göre olası alerjenleri gösterir | React Native, FastAPI, YOLO11 |
+| 🍽️ [**Alerji Tepsisi**](https://github.com/muhammedcyber/alerji-tepsisi) | Yemek tepsisinin fotoğrafından yemekleri tanır, reçetelere göre olası alerjenleri gösterir | React Native, FastAPI, YOLO11 |
 ### 🏢 Uçtan uca kurumsal altyapı
 
 Sistem ve ağ eğitimimin projesinde, bir şirketin ihtiyaç duyacağı altyapıyı VMware vSphere üzerinde sıfırdan kurdum:
